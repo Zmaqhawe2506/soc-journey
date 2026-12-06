@@ -1,0 +1,5 @@
+print("=" * 38)
+print("Name: Maqhawe Zulu")
+print("Goal: To learn Python programming")
+print("Hours a year at 15 hours a week:",15 * 52)
+print("=" * 38)
