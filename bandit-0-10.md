@@ -58,7 +58,7 @@ a legal wargame for practising the Linux terminal.
   
 ## Level 10 → 11
 - **Clue:** the data is base64-encoded.
-- **Commands:** sbase64 -d data.txt
+- **Commands:** base64 -d data.txt
 - **Lesson:** base64 hides, it doesn't protect. Decode with base64 -d, and never trust it as security.
 
 
@@ -72,3 +72,8 @@ a legal wargame for practising the Linux terminal.
 ## How this applies to SOC work
 Analysts search logs and systems the same way: find, grep, sort, uniq and
 reading error messages carefully are everyday tools.
+
+## Speed runs
+| Date | Run | Time |
+|------|-----|------|
+| 6 Dec 2026 | Levels 0 → 10 from memory | 12:08 |
